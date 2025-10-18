@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "IISHostedWebApp": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:64078;http://localhost:64079"
+    }
+  }
+}
